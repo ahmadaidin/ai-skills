@@ -67,7 +67,7 @@ Every PR main review body MUST include this priority guide and footer:
 **Reviewed by:** *<provider>/<model> with <agent_harness>*
 ```
 
-For each confirmed finding, prefer an inline review comment on the exact changed line. Use a normal PR-level comment only when no changed line accurately represents the defect. Each finding MUST state priority, evidence, impact, and a concrete requested correction.
+For each confirmed finding, ALWAYS use an inline review comment on the exact changed line UNLESS the finding scope is not the exact changed line. Use a normal PR-level comment only when no changed line accurately represents the defect. Each finding MUST state priority, evidence, impact, and a concrete requested correction.
 
 If one or more P0–P2 findings exist, submit a GitHub review with `REQUEST_CHANGES`. Otherwise submit `APPROVE` only when the PR has no actionable findings; do not approve when review evidence is incomplete. Submit the main review through `gh pr review` or `gh api` as appropriate.
 
